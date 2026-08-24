@@ -1,0 +1,6 @@
+{
+  "name": "Macrocosmos: El Universo Económico",
+  "description": "Explorador interactivo de macroeconomía con visualización astronómica en canvas, simulación física de variables interconectadas, observatorio de cometas, recorrido guiado de audio a 2 voces y base de conocimiento con preguntas y respuestas académicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
